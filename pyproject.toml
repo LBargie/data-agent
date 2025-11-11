@@ -1,0 +1,18 @@
+[project]
+name = "data-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "dotenv>=0.9.9",
+    "duckdb>=1.2.0",
+    "jupyterlab>=4.3.5",
+    "narwhals>=1.39.1",
+    "pandas>=2.2.3",
+    "polars>=1.22.0",
+    "pyarrow>=19.0.0",
+    "pydantic>=2.10.6",
+    "pydantic-ai[google]>=0.0.24",
+    "pytest>=8.4.2",
+]
